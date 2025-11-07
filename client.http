@@ -1,0 +1,18 @@
+### Criar URL curta
+POST http://localhost:3000/api/urls
+Content-Type: application/json
+
+{
+  "originalUrl": "https://google.com",
+  "expiresInDays": 1
+}
+
+### Acessar URL curta
+GET http://localhost:3000/api/urls
+
+### Acessar URL stats
+GET http://localhost:3000/api/urls/f0TRHQ/stats
+
+
+### Ver estatísticas
+GET http://localhost:3000/api/urls/76ecf0f4-eea4-4fa7-ab4e-55f81cd987e2/stats
